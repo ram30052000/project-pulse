@@ -1,0 +1,14 @@
+{
+  "name": "project-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A polished project management workspace for teams",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
